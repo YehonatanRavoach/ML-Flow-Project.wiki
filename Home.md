@@ -84,11 +84,3 @@ To use this project:
 2. Follow the instructions in each section of the notebook.
 3. Complete each part, adding code cells as needed.
 4. Make sure to document your process, decisions, and findings within the notebook.
-
-## Contributing
-
-This is an assignment project and is not open for external contributions. However, if you find any issues or have suggestions for improvements, please contact your course instructor.
-
-## License
-
-Please refer to your course materials or instructor for information about the license and usage rights for this assignment.
