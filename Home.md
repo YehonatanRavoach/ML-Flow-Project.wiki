@@ -13,8 +13,6 @@
    - [Part 4: Training](#part-4-training)
    - [Part 5: Model Performance Estimation](#part-5-model-performance-estimation)
 5. [Usage](#usage)
-6. [Contributing](#contributing)
-7. [License](#license)
 
 ## Project Overview
 
