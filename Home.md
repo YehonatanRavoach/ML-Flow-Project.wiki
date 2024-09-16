@@ -30,21 +30,6 @@ To run this project, you will need:
 - Jupyter Notebook
 - Required Python libraries (list to be specified in the notebook)
 
-### Installation
-
-1. Clone the repository:
-   ```
-   git clone https://github.com/YehonatanRavoach/ML-Flow-Project
-   ```
-2. Navigate to the project directory:
-   ```
-   cd supervised-learning-flow-assignment
-   ```
-3. Install required dependencies (if a requirements.txt is provided):
-   ```
-   pip install -r requirements.txt
-   ```
-
 ## Project Structure
 
 The main component of this project is a Jupyter notebook named `Assignment2_supervised_learning_flow.ipynb`. This notebook is structured into five main parts, guiding you through the supervised learning process.
