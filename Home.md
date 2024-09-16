@@ -34,7 +34,7 @@ To run this project, you will need:
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/supervised-learning-flow-assignment.git
+   git clone https://github.com/YehonatanRavoach/ML-Flow-Project
    ```
 2. Navigate to the project directory:
    ```
